@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/2303a51546/2303A51546/issues"
   },
-  "homepage": "https://github.com/2303a51546/2303A51546#readme"
+  "homepage": "https://github.com/2303a51546/2303A51546#readme",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
 }
