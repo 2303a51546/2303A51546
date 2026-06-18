@@ -1,0 +1,21 @@
+{
+  "name": "2303a51546",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2303a51546/2303A51546.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/2303a51546/2303A51546/issues"
+  },
+  "homepage": "https://github.com/2303a51546/2303A51546#readme"
+}
